@@ -4,13 +4,13 @@
     {
       "gender_letter": "M",
       "headline": {
-        "colorway_name": "Arctic Blue/Aegean Blue",
-        "image_url": "https://www.holabirdsports.com/cdn/shop/files/043985_3.jpg?v=1765825814",
+        "colorway_name": "Black/Blue Fade",
+        "image_url": "https://img.runningwarehouse.com/watermark/rs.php?path=A5NM01-1.jpg&nw=455",
         "price_usd": 129.96,
         "retailer": "running_warehouse",
-        "source_url": "https://www.runningwarehouse.com/ASICS_Novablast_5/descpage-ANB5M4.html"
+        "source_url": "https://www.runningwarehouse.com/ASICS_Novablast_5/descpage-A5NM01.html"
       },
-      "last_scraped_at": "2026-12-02T12:12:26.067937+00:00",
+      "last_scraped_at": "2026-12-03T16:13:57.943284+00:00",
       "policy_label": "any colorway",
       "rows": [
         {
@@ -32,7 +32,7 @@
           "matches_policy": true,
           "price_usd": 129.95,
           "retailer": "holabird",
-          "scraped_at": "2026-12-02T12:12:26.067937+00:00",
+          "scraped_at": "2026-12-03T16:13:57.943284+00:00",
           "source_url": "https://www.holabirdsports.com/products/asics-novablast-5-mens-arctic-blue-aegean-blue"
         },
         {
@@ -58,17 +58,6 @@
           "source_url": "https://www.holabirdsports.com/products/asics-novablast-5-mens-sunny-sizzle-sky-lemon-spark"
         },
         {
-          "colorway_code": "ANB5M4",
-          "colorway_name": "Arctic Blue/Aegean Blue",
-          "image_url": "https://www.holabirdsports.com/cdn/shop/files/043985_3.jpg?v=1765825814",
-          "in_stock": true,
-          "matches_policy": true,
-          "price_usd": 129.96,
-          "retailer": "running_warehouse",
-          "scraped_at": "2026-09-03T17:28:37.861958+00:00",
-          "source_url": "https://www.runningwarehouse.com/ASICS_Novablast_5/descpage-ANB5M4.html"
-        },
-        {
           "colorway_code": "A5NM01",
           "colorway_name": "Black/Blue Fade",
           "image_url": "https://img.runningwarehouse.com/watermark/rs.php?path=A5NM01-1.jpg&nw=455",
@@ -87,7 +76,7 @@
       "width": "D"
     }
   ],
-  "generated_at": "2026-12-02T12:12:41.010089+00:00",
+  "generated_at": "2026-12-03T16:14:13.116813+00:00",
   "is_stale": false,
-  "last_scrape_at": "2026-12-02T12:12:26.067937+00:00"
+  "last_scrape_at": "2026-12-03T16:13:57.943284+00:00"
 }
